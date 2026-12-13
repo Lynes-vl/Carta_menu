@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta | Roger's Chicken</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f1ea;color:#2e2018;line-height:1.4}
+header,main,footer{max-width:640px;margin:0 auto}
+header{text-align:center;padding:20px 16px 12px}
+header img{width:120px;height:120px;object-fit:cover;border-radius:16px}
+header h1{font-size:1.5rem;color:#c41e12;margin-top:8px}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;padding:10px 12px;background:#c41e12}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;padding:7px 14px;border:1px solid #ffffff80;border-radius:99px}
+section{padding:8px 12px;scroll-margin-top:60px}
+h2{color:#c41e12;font-size:1.35rem;margin:14px 0 8px}
+.nota{margin:-4px 0 10px;color:#6b584c}
+.plato,.batido{display:flex;gap:12px;background:#fff;border-radius:12px;padding:10px;margin-bottom:10px;align-items:center}
+.plato img{width:108px;height:80px;object-fit:contain;flex:none}
+.batido img{width:80px;flex:none}
+.info{flex:1;min-width:0}
+.linea{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+h3{font-size:1rem}
+.precio{font-weight:700;color:#c41e12;white-space:nowrap}
+p{font-size:.88rem;color:#6b584c;margin-top:2px}
+.tag{font-size:.72rem;font-weight:700;color:#c41e12;text-transform:uppercase}
+.al{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin-top:6px}
+.al li{font-size:.7rem;font-weight:600;color:#fff;background:var(--c);padding:1px 7px;border-radius:99px}
+.sub{margin:16px 0 6px}
+.bebidas{list-style:none;background:#fff;border-radius:12px;padding:4px 12px}
+.bebidas li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eee3d8}
+.bebidas li:last-child{border:0}
+.bebidas b{white-space:nowrap}
+footer{text-align:center;padding:24px 16px 40px;font-size:.9rem}
+footer a{color:#c41e12;font-weight:700}
+footer p{margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<img src="img/logo.jpg" alt="Roger's Chicken, pollo a la brasa y broaster">
+<h1>Nuestra carta</h1>
+<p>Restaurante peruano · Pollos a la brasa en horno ecológico al carbón</p>
+</header>
+<nav><a href="#pollo">Pollo</a><a href="#combos">Combos</a><a href="#entrantes">Entrantes</a><a href="#especialidades">Especialidades</a><a href="#extras">Extras</a><a href="#postres">Postres</a><a href="#bebidas">Bebidas</a></nav>
+<main>
+<section id="pollo">
+<h2>Pollo a la brasa</h2>
+<article class="plato">
+  <img src="img/cuarto.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>1/4 de pollo con patatas</h3><span class="precio">7 €</span></div>
+    <p>Pecho o pierna. Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#96730f">Mostaza</li><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/medio.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>1/2 pollo con patatas</h3><span class="precio">10 €</span></div>
+    <p>Dos salsas a elegir</p>
+    <ul class="al"><li style="--c:#96730f">Mostaza</li><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/solo.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pollo solo</h3><span class="precio">13 €</span></div>
+    <p>Dos salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/brasa.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pollo a la brasa con patatas</h3><span class="precio">17 €</span></div>
+    <p>Dos salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/frito.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pollo frito con patatas</h3><span class="precio">17 €</span></div>
+    <p>Dos salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/salchipollo.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Salchi Pollo Especial</h3><span class="precio">10 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/broaster.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pollo Broaster</h3><span class="precio">10 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/mostrito.jpg" alt="" loading="lazy">
+  <div class="info">
+    <span class="tag">Nuevo</span>
+    <div class="linea"><h3>Mostrito</h3><span class="precio">12 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+</section>
+<section id="combos">
+<h2>Menús y combos</h2>
+<p class="nota">Pollo entero, patatas y ensalada</p>
+<article class="plato">
+  <img src="img/c-chaufa.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo Chaufa</h3><span class="precio">30 €</span></div>
+    <p>Con arroz chaufa. Cuatro salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/c-1.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo 1</h3><span class="precio">25 €</span></div>
+    <p>Con arroz blanco. Tres salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/c-comb.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo Combinado</h3><span class="precio">32 €</span></div>
+    <p>Cuatro salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/c-esp1.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo Especial (chaufa)</h3><span class="precio">38 €</span></div>
+    <p>Con refresco de 2 L. Cuatro salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/c-2.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo 2</h3><span class="precio">33 €</span></div>
+    <p>Con refresco de 2 L. Tres salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/c-esp2.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combo Especial (combinado)</h3><span class="precio">40 €</span></div>
+    <p>Con refresco de 2 L. Cuatro salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#96730f">Mostaza</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+</section>
+<section id="entrantes">
+<h2>Entrantes</h2>
+<article class="plato">
+  <img src="img/ceviche.jpg" alt="" loading="lazy">
+  <div class="info">
+    <span class="tag">Plato estrella del Perú</span>
+    <div class="linea"><h3>Ceviche de pescado</h3><span class="precio">15 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#1c3590">Pescado</li><li style="--c:#3f8a14">Apio</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/huancaina.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Papa a la Huancaína</h3><span class="precio">7 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#6b2e14">Lácteos</li><li style="--c:#c96a00">Huevos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/tamal.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Tamal peruano</h3><span class="precio">7 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#9c5524">Cacahuetes</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/tigre.jpg" alt="" loading="lazy">
+  <div class="info">
+    <span class="tag">Nuevo</span>
+    <div class="linea"><h3>Leche de Tigre</h3><span class="precio">10 €</span></div>
+    <ul class="al"><li style="--c:#1c3590">Pescado</li><li style="--c:#3f8a14">Apio</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/croq-media.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>1/2 ración de croquetas de pollo a la brasa</h3><span class="precio">6 €</span></div>
+    <p>Caseras. Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#c0293f">Frutos de cáscara</li><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li><li style="--c:#c96a00">Huevos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/croquetas.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Croquetas de pollo a la brasa</h3><span class="precio">10 €</span></div>
+    <p>Caseras. Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li><li style="--c:#c96a00">Huevos</li><li style="--c:#c0293f">Frutos de cáscara</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/salchipapa.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Salchipapa</h3><span class="precio">7 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/choclo.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Choclo con queso</h3><span class="precio">8 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/yuca.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Yuca frita</h3><span class="precio">7 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/camote.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Camote frito (batata)</h3><span class="precio">5 €</span></div>
+    <p>Una salsa</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/anticucho.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Anticucho de ternera</h3><span class="precio">10 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#6b2e14">Lácteos</li><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/ensalada.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Ensalada</h3><span class="precio">5 €</span></div>
+    <p>Con una salsa</p>
+    <ul class="al"><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+</section>
+<section id="especialidades">
+<h2>Especialidades</h2>
+<article class="plato">
+  <img src="img/salteado.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pollo salteado</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/chicharron.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Chicharrón de cerdo</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/rellena.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Papa rellena de ternera</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#c96a00">Huevos</li><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/aji.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Ají de gallina</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#6b2e14">Lácteos</li><li style="--c:#c96a00">Huevos</li><li style="--c:#c0293f">Frutos de cáscara</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/lomo.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Lomo salteado de ternera</h3><span class="precio">15 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/bandeja.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Bandeja Roger</h3><span class="precio">22 €</span></div>
+    <p>Anticucho, rachi, 1/4 de pollo, huancaína y choclo. Dos salsas a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/arrozpollo.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Arroz con pollo</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/seco.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Seco de ternera</h3><span class="precio">15 €</span></div>
+    <p>Una salsa a elegir</p>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/aeropuerto.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Aeropuerto</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/chaufa.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Arroz chaufa</h3><span class="precio">10 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/tallarin.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Tallarín chino</h3><span class="precio">12 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/combinado.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Combinado</h3><span class="precio">15 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#c96a00">Huevos</li><li style="--c:#0b7d3e">Soja</li></ul>
+  </div>
+</article>
+</section>
+<section id="extras">
+<h2>Guarniciones y extras</h2>
+<article class="plato">
+  <img src="img/g-patatas.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Patatas fritas</h3><span class="precio">4 €</span></div>
+    <p>Con una salsa</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-arroz.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Arroz blanco</h3><span class="precio">3 €</span></div>
+    <p>Con una salsa</p>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-criolla.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Salsa criolla</h3><span class="precio">2,50 €</span></div>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-frijoles.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Frijoles</h3><span class="precio">4 €</span></div>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-cancha.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Tapa de cancha</h3><span class="precio">2 €</span></div>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-empanada.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Empanada de pollo casera</h3><span class="precio">3 €</span></div>
+    <p>Una salsa a elegir</p>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#c96a00">Huevos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/g-salsas.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Salsa extra</h3><span class="precio">0,50 €/ud.</span></div>
+    <p>Ají, chimichurri, mostaza con miel o rocoto</p>
+    <ul class="al"><li style="--c:#96730f">Mostaza</li></ul>
+  </div>
+</article>
+</section>
+<section id="postres">
+<h2>Postres</h2>
+<article class="plato">
+  <img src="img/p-choco.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Tarta de chocolate</h3><span class="precio">5 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/p-helada.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Tarta helada</h3><span class="precio">5 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/p-limon.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Pie de limón</h3><span class="precio">5 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/p-alfajor.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Alfajores</h3><span class="precio">6 €</span></div>
+    <ul class="al"><li style="--c:#e8641f">Gluten</li><li style="--c:#6b2e14">Lácteos</li></ul>
+  </div>
+</article>
+<article class="plato">
+  <img src="img/p-helados.jpg" alt="" loading="lazy">
+  <div class="info">
+    <div class="linea"><h3>Helados</h3><span class="precio">2,50 €</span></div>
+    <p>Solo en temporada</p>
+  </div>
+</article>
+</section>
+<section id="bebidas">
+<h2>Bebidas</h2>
+<div class="batido"><img src="img/batidos.jpg" alt="Batidos de fruta" loading="lazy"><div><div class="linea"><h3>Batidos de fruta</h3><span class="precio">5 €</span></div><p>Con leche o agua, tú decides.</p><p>Mango, maracuyá, guanábana, lúcuma, guayaba, tamarindo, tomate, coco, mora, fresa, lulo y piña.</p></div></div>
+<h3 class="sub">Agua y refrescos</h3>
+<ul class="bebidas">
+<li><span>Coca-Cola normal</span><b>2,00 €</b></li>
+<li><span>Coca-Cola Zero</span><b>2,00 €</b></li>
+<li><span>Coca-Cola Zero Zero</span><b>2,00 €</b></li>
+<li><span>Fanta naranja o limón</span><b>2,00 €</b></li>
+<li><span>7UP</span><b>2,00 €</b></li>
+<li><span>Aquarius naranja o limón</span><b>2,50 €</b></li>
+<li><span>Nestea</span><b>2,50 €</b></li>
+<li><span>Agua pequeña</span><b>1,50 €</b></li>
+<li><span>Agua grande</span><b>2,50 €</b></li>
+<li><span>Agua con gas</span><b>1,80 €</b></li>
+<li><span>Zumo de piña o melocotón</span><b>1,50 €</b></li>
+<li><span>Inca Kola botellín</span><b>3,50 €</b></li>
+<li><span>Inca Kola 2 L</span><b>10,00 €</b></li>
+<li><span>Postobón lata</span><b>3,00 €</b></li>
+<li><span>Postobón 2 L</span><b>8,00 €</b></li>
+<li><span>Foco coco o tamarindo</span><b>3,00 €</b></li>
+</ul>
+<h3 class="sub">Cervezas</h3>
+<ul class="bebidas">
+<li><span>Caña</span><b>1,50 €</b></li>
+<li><span>Sevillano</span><b>2,80 €</b></li>
+<li><span>Jarra</span><b>3,50 €</b></li>
+<li><span>Botellín Cruzcampo</span><b>1,50 €</b></li>
+<li><span>Botellín Cruzcampo SIN</span><b>2,00 €</b></li>
+<li><span>Radler</span><b>2,50 €</b></li>
+<li><span>Cruzcampo sin gluten</span><b>3,50 €</b></li>
+<li><span>Cusqueña negra, rubia o trigo</span><b>3,50 €</b></li>
+<li><span>Pilsener</span><b>3,50 €</b></li>
+<li><span>Pilsen Callao</span><b>3,50 €</b></li>
+<li><span>Poker</span><b>3,50 €</b></li>
+<li><span>Corona</span><b>3,00 €</b></li>
+<li><span>Budweiser</span><b>3,00 €</b></li>
+<li><span>Heineken</span><b>3,00 €</b></li>
+<li><span>Cerveza con quinoa</span><b>6,00 €</b></li>
+<li><span>Ladrón de Manzanas</span><b>2,50 €</b></li>
+</ul>
+<h3 class="sub">Vinos y licores</h3>
+<ul class="bebidas">
+<li><span>Pisco Sour</span><b>8,00 €</b></li>
+<li><span>Maceta de verano</span><b>2,80 €</b></li>
+<li><span>Copa de Ribera</span><b>3,50 €</b></li>
+<li><span>Copa de Rioja</span><b>3,50 €</b></li>
+<li><span>Copa de la casa</span><b>2,00 €</b></li>
+<li><span>Copa de Barbadillo</span><b>3,50 €</b></li>
+<li><span>Copa de Árabe</span><b>3,50 €</b></li>
+<li><span>Copa de Canasta</span><b>2,80 €</b></li>
+<li><span>Botella de Rioja</span><b>18,00 €</b></li>
+<li><span>Botella de Ribera</span><b>18,00 €</b></li>
+<li><span>Botella Árabe</span><b>18,00 €</b></li>
+<li><span>Botella Barbadillo</span><b>18,00 €</b></li>
+<li><span>Cubata</span><b>6,00 €</b></li>
+<li><span>Cubata premium</span><b>8,00 €</b></li>
+<li><span>Chupito</span><b>2,50 €</b></li>
+<li><span>Chupito premium</span><b>3,00 €</b></li>
+<li><span>Descorche</span><b>5,00 €</b></li>
+</ul>
+<h3 class="sub">Otros</h3>
+<ul class="bebidas">
+<li><span>Pan y picos</span><b>1,50 €</b></li>
+<li><span>Bolsa + tarrina</span><b>0,80 €</b></li>
+<li><span>Bolsa</span><b>0,10 €</b></li>
+</ul>
+</section>
+</main>
+<footer>
+<p><strong>Si tienes alguna alergia alimentaria, consulta con nuestro personal.</strong></p>
+<p>IVA incluido</p>
+<p>Avda. San Lázaro s/n (esquina Playa Valdelagrana), 41009 Sevilla</p>
+<p><a href="tel:+34955110504">955 11 05 04</a> · <a href="https://wa.me/34633893397">WhatsApp 633 89 33 97</a></p>
+<p>De 12:00 a 24:00 · Jueves cerrado<br>No cerramos cocina al mediodía</p>
+</footer>
+</body>
+</html>
